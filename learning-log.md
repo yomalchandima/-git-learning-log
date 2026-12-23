@@ -9,6 +9,6 @@ I'm learning Git and version control to track my work.
 - Push my work to GitHub
 
 ## What I Learned Today
-- Git tracks changes to files over time
-- Branches let you experiment without affecting the main project
-- You can merge branches back together when ready
+- Attempt to merge two branches with conflicting changes.
+- Read and understand Git's conflict markers.
+- Resolve the conflict and complete the merge commit.
